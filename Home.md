@@ -4,6 +4,11 @@ We provide Python code to convert existing computer vision databases into spikin
 
  - Poisson
  - Rank-ordered (via the FoCal algorithm)
- - DVS recordings (moving and flashing)
+
+Other sets of spiking representation included are:
+ - DVS recordings of flashing images (https://goo.gl/ru0fXP)
+ - DVS recordings of flashing images (http://www2.imse-cnm.csic.es/caviar/MNISTDVS.html)
+
+
 
 
