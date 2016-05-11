@@ -1,27 +1,35 @@
 **Input type**: Poisson spikes (NE15-Poissonian)
 
 **Network**: 
- - Spiking RBM
+ - Spiking Deep Belief Network (DBN)
  - One input layer network 
  - Two hidden layers (500 neurons each)
  - Fully connected decision layer (10 neurons)
- - Current based LIF-exp neurons
+ - Current based LIF-exp neurons:
+
+   | Parameter  | Values | Units |
+   |:----------:|:------:|:-----:|
+   | Tau_m      | 5      | s     |
+   | Tau_refrac | 2      | ms    |
+   | V_reset    | 0      | mV    |
+   | V_rest     | 0      | mV    |
+   | V_thresh   | 1      | mV    |
 
 **Training**: 
- - K-means clusters as preprocessing (to select appropriate decision neuron)
- - Supervised STDP
- - A total of 18,000 biological seconds
+ - Off-line training
+ - Unsupervised standard Contrastive Divergence for first layers
+ - Decision layer is trained with supervision
+ - Siegert approximation as the activation function
 
 **Testing**: 
- - 5k Hz input rate
- - 1s per test and 200ms interval silence (in biological time)
+ - 1.5 kHz input rate
+ - Weights are just transferred to the spiking network
 
 **Performance**: 
- - 92.99% accuracy
- - 13.82ms latency
- - 4.17M Sopbs
-
+ - 94.94% accuracy
+ - 16ms latency
+ - 1.88M Sopbs
 
 | Hardware Platform | Accuracy (%) | Sim Time (s) | Enery (KJ) | Ref | 
 |:---:|:---:|:---:|:---:|:---:|
-| [SpiNNaker](http://ieeexplore.ieee.org/xpl/abstractAuthors.jsp?arnumber=6750072) | 92.99 | 12,000 | 4.92 |	
+| [SpiNNaker](http://ieeexplore.ieee.org/xpl/abstractAuthors.jsp?arnumber=6750072) | 94.94 | 10, 000 | 2.97 |	
