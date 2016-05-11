@@ -15,5 +15,5 @@ Other sets of spiking representation included are:
 
 ### Benchmark networks:
  - [Study Case I](https://github.com/NEvision/NE15/wiki/Benchmark-Network-I)
-
+ - [Study Case II](https://github.com/NEvision/NE15/wiki/Benchmark-Network-II)
 
