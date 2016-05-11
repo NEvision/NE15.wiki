@@ -3,7 +3,16 @@
 **Network**: 
  - One input layer network 
  - Fully connected decision layer(50x10)
- - Current based LIF-exp neurons
+ - Current based LIF-exp neurons:
+
+   | Parameter  | Values | Units |
+   |:----------:|:------:|:-----:|
+   | C_m        | 0.25   | nF    |
+   | Tau_m      | 20     | ms    |
+   | Tau_refrac | 2      | ms    |
+   | V_reset    | -70    | mV    |
+   | V_rest     | -65    | mV    |
+   | V_thresh   | -50    | mV    |
 
 **Training**: 
  - K-means clusters as preprocessing (to select appropriate decision neuron)
