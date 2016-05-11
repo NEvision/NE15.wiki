@@ -1,12 +1,23 @@
-**Input type**: Poisson spikes: NE15-Poissonian
+**Input type**: Poisson spikes (NE15-Poissonian)
 
-**Network**: Simple one layer network, fully connected decision layer(50x10), current based LIF-exp neuron
+**Network**: 
+ - One input layer network 
+ - Fully connected decision layer(50x10)
+ - Current based LIF-exp neurons
 
-**Training**: K-means clusters as preprocessing, Supervised STDP, 18,000 biological second
+**Training**: 
+ - K-means clusters as preprocessing (to select appropriate decision neuron)
+ - Supervised STDP
+ - A total of 18,000 biological seconds
 
-**Testing**: 5k Hz input rate, 1s per test and 200ms interval silence (in biological time)
+**Testing**: 
+ - 5k Hz input rate
+ - 1s per test and 200ms interval silence (in biological time)
 
-**Performance**: 92.99% accuracy, 13.82ms latency, 4.17M Sopbs
+**Performance**: 
+ - 92.99% accuracy
+ - 13.82ms latency
+ - 4.17M Sopbs
 
 
 | Hardware Platform | Accuracy (%) | Sim Time (s) | Enery (KJ) | Ref | 
