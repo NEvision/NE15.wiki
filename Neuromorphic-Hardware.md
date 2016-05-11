@@ -7,6 +7,12 @@ We categorize systems with the following criteria:
  - Simulation time. Biological real time, faster than real time?
  - Energy consumption.
 
+
+***
+
+
+The systems we reviewed are (in order of appearance):
+ 
 1. [**HI-CANN**](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5536970):
  - Mixed-mode (analogue neurons and digital communications)
  - Scalable
