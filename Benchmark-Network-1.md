@@ -22,4 +22,4 @@
 
 | Hardware Platform | Accuracy (%) | Sim Time (s) | Enery (KJ) | Ref | 
 |:---:|:---:|:---:|:---:|:---:|
-| SpiNNaker ([ref](http://ieeexplore.ieee.org/xpl/abstractAuthors.jsp?arnumber=6750072)) | 92.99 | 12,000 | 4.92 |	
+| [SpiNNaker](http://ieeexplore.ieee.org/xpl/abstractAuthors.jsp?arnumber=6750072) | 92.99 | 12,000 | 4.92 |	
