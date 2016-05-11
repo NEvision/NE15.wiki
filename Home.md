@@ -14,6 +14,6 @@ Other sets of spiking representation included are:
  A list of reviewed hardware characteristics can be found [here](https://github.com/NEvision/NE15/wiki/Neuromorphic-Hardware) 
 
 ### Benchmark networks:
- - [Study Case I](https://github.com/NEvision/NE15/wiki/Benchmark-Network-1)
+ - [Study Case I](https://github.com/NEvision/NE15/wiki/Benchmark-Network-I)
 
 
