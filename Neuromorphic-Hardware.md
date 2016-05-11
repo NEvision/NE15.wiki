@@ -21,8 +21,34 @@ We categorize systems with the following criteria:
  - Scalable
  - Configurable parameters of neuron models
  - No plasticity
- - Analogue synapse
+ - Analogue neurons and synapses
  - Real time
  - 22 pJ/SE
 
-3. 
+3. [**Spinnaker**](http://ieeexplore.ieee.org/xpl/abstractAuthors.jsp?arnumber=6750072):
+ - Digital (software neuron and synapse models, digital communications)
+ - Scalable
+ - Programmable neuron, synapse and axonal delays.
+ - Programmable plasticity rule
+ - 11- to 14-bit synapses
+ - Real time
+ - 8 nJ/SE
+
+4. [**Neurogrid**](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6805187):
+ - Mixed-mode
+ - Scalable
+ - Configurable parameters of neuron models
+ - Fixed plasticity rule
+ - 13-bit shared synapses
+ - Real time
+ - 941 pJ/SE
+
+5. [**TrueNorth**](http://science.sciencemag.org/content/345/6197/668.short):
+ - Digital (ASIC implemented neuron models, digital communications)
+ - Scalable
+ - Configurable parameters of neuron models
+ - No plasticity
+ - 122 bits for parameters and states. Synapses can have one of four possible signed integers and an ON-OFF switch (we consider this 4-bit precision)
+ - Real time
+ - 26 pJ/SE
+ 
