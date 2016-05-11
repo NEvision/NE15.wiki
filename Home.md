@@ -1,7 +1,7 @@
 # Welcome to the Neural Engineering Visual Database home!
 
 ### MNIST spike representations
-We provide Python code to convert existing computer vision databases into spiking representations; the conversion methods available are ([NE15](https://github.com/NEvision/NE15/archive/master.zip)):
+We provide Python code to convert existing computer vision databases into spiking representations; the conversion methods available are ([NE15](https://github.com/NEvision/NE15)):
 
  - Poisson
  - Rank-ordered (via the FoCal algorithm)
